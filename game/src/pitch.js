@@ -1,0 +1,2 @@
+export const P={w:800,h:500,g:120};
+export function drawPitch(c){const{w,h,g}=P;c.fillStyle='#1f7a3a';c.fillRect(0,0,w,h);c.fillStyle='#1a6b33';for(let i=0;i<8;i++)c.fillRect(i%2?w/8*i:0,0,w/8,h);c.strokeStyle='#e8f5e9';c.lineWidth=2;c.strokeRect(10,10,w-20,h-20);c.beginPath();c.moveTo(w/2,10);c.lineTo(w/2,h-10);c.stroke();c.beginPath();c.arc(w/2,h/2,55,0,7);c.stroke();c.strokeRect(10,(h-g)/2,80,g);c.strokeRect(w-90,(h-g)/2,80,g);c.fillStyle='#cfd8dc';c.fillRect(0,(h-g)/2,10,g);c.fillRect(w-10,(h-g)/2,10,g);}

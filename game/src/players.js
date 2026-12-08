@@ -1,0 +1,4 @@
+import{P}from'./pitch.js';
+function mk(id,team,x,y){return{id,team,x,y,vx:0,vy:0,r:14};}
+export function createSquads(){return{home:{name:'Harbour',color:'#1565c0',score:0,players:{a:mk('a','home',P.w*.25,P.h*.3),b:mk('b','home',P.w*.3,P.h*.5),c:mk('c','home',P.w*.25,P.h*.7)}},away:{name:'Neon',color:'#ef6c00',score:0,players:{d:mk('d','away',P.w*.75,P.h*.3),e:mk('e','away',P.w*.7,P.h*.5),f:mk('f','away',P.w*.75,P.h*.7)}}};}
+export function drawSquad(c,s){for(const t of[s.home,s.away]){for(const p of Object.values(t.players)){c.beginPath();c.arc(p.x,p.y,p.r,0,7);c.fillStyle=t.color;c.fill();c.strokeStyle='#fff';c.stroke();}}}
