@@ -1,3 +1,4 @@
+// authored: harbour-lights-cup soccer build
 // Harbour Lights Cup: original five-a-side soccer entry for make.fun.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
